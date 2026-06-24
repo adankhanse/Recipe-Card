@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    width: 100%;
+    height: 100%;
+    background-color:  hsl(30, 54%, 90%);
+        font-family: sans-serif;
+}
+
+.main{
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.start{
+   width: 50%;
+     max-width: 750px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.first img{
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+   
+}
+
+
+.second{
+margin-top: 1.5rem;
+}
+
+
+.second h2{
+color: hsl(30, 10%, 34%);
+font-size: 29px;
+}
+
+.second p{
+    margin-top: 0.6rem;
+    line-height: 21px;
+    color: hsl(24, 5%, 18%);
+    font-size: 17px;
+}
+
+.third{
+    background-color:hsl(330, 100%, 98%);
+    border-radius: 9px;
+    /* height: 5rem; */
+     padding: 25px;
+    margin-top: 1.6rem;
+}
+
+.third h3{
+    color: hsl(332, 51%, 32%);
+}
+
+.third ul{
+    margin-top: 0.8rem;
+}
+
+.third  li{
+    margin-bottom: 0.9rem;
+     padding-left: 16px;
+}
+
+.fourth{
+    margin-top: 1.5rem;
+    /* color: hsl(14, 45%, 36%); */
+}
+
+.fourth h2{
+    color:  hsl(14, 45%, 36%);
+    font-size: 28px;
+}
+
+.fourth ul{
+    margin-top: 0.8rem;
+}
+
+.fourth li{
+    margin-bottom: 0.9rem;
+    padding-left: 16px;
+}
+
+.fifth{
+    margin-top: 1.2rem;
+}
+
+.fifth h2{
+    color: hsl(14, 45%, 36%);
+}
+
+.fifth ol{
+    margin-top: 1rem;
+}
+
+.fifth li{
+    padding-left: 19px;
+    margin-bottom: 0.5rem;
+    line-height: 20px;
+}
+
+.seventh {
+    margin-top: 1rem;
+    
+}
+
+.seventh h2{
+    color:  hsl(14, 45%, 36%);
+}
+
+.seventh p{
+    margin-top: 1.1rem;
+}
+
+.seventh table{
+    width: 100%;
+    border-collapse: collapse;
+    
+}
+
+.seventh td{
+    padding: 12px 30px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.seventh td:last-child{
+     color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+
+    .start{
+        width: 90%;
+        padding: 20px;
+    }
+
+    .second h2{
+        font-size: 2rem;
+    }
+
+    .fourth h2,
+    .fifth h2,
+    .seventh h2{
+        font-size: 1.7rem;
+    }
+
+    .second p,
+    .fifth li,
+    .fourth li{
+        font-size: 0.95rem;
+    }
+
+    .seventh td{
+        padding: 12px 15px;
+    }
+}
